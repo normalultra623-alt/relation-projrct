@@ -86,3 +86,82 @@ users = [
 
 # if user_found:
 #     print("Filankes girish etsin")
+
+
+
+
+# user = { 
+#     'name': 'Elnur',
+#     'height': 179,
+#     'phone': {
+#         'model': 'Iphone',
+#     },
+#     'orders': ['book', 'mouse', 'mousepad']
+# }
+
+
+# user=['height',179+1]
+# print(user)
+
+# user['phone']='iphone'
+# user['phone']='Samsung'
+# print(user)
+
+# phone='Iphone'
+# phone='Samsung'
+# print("your Phone model:",phone)
+
+
+# ad=('Adiniz daxil edin')
+
+# del ad
+
+# print('ad silindi')
+
+# user['orders'].pop(0)
+# print(user)
+
+
+
+# user['orders'].insert(0, 'ball')
+
+# print(user)
+
+# user['orders'].insert(4,'headphones')
+# print(user)
+
+info=["Resul","Serifov",35]
+
+# info=bytearray["Resul","Sefirov",35]
+# print(info)
+
+# result=bytearray.info(3)
+# print(result)
+
+shop = {
+    "t-shirt": 59.00,
+    "jeans": 75.00,
+    "sweatshirt": 60.00, 
+    "shoes": 124.99, 
+    "jacket": 154.90
+}
+
+# product = input("Məhsul adını daxil edin: ")
+
+# price = shop.get(product)
+
+# print("Məhsul adını daxil edin:",price)
+
+# shop["hat"] = 25.00
+# shop["bag"] = 45.50
+# shop["socks"] = 10.00
+
+# print(shop)
+
+
+# print(len(shop))
+
+# for item in shop:
+#     shop[item] = shop[item] * 1.3
+
+# print(shop)
