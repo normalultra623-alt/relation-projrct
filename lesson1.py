@@ -390,3 +390,102 @@
 # print(any(l)).__hash__
 
 
+# male="Oghlan"
+
+# if print(input(male)):
+#     ("gede bilersen:")
+# else:
+#     print("artiq gede bilmez")
+
+
+
+# string='cat'
+# width=5
+
+# for item in string:
+#     if string.ljust(width):
+#         item
+
+# print(item) 
+
+
+# string='cat'
+# width=5
+
+# for item in string:
+#     if string.ljust(width):
+#         item==string
+
+# print(item) 
+
+
+# string='cat'
+# width=5
+
+# for item in string:
+#     if item==string.ljust(width):
+#         item+=-4
+
+# print(item) 
+
+# string="ZEVS ARE AWESOME"
+
+# for value in string:
+#     if(string.lower()):
+#         print("The strings are same")
+#     else:
+#         print("The strings are not same")
+
+
+
+# string="ISREAL and PALESTINE LIVE PEACE"
+
+# for item in string:
+#     if(string.lower()):
+#         print("Maybe Israil stop killing childs")
+#     elif("Israil fight hamas like man and get peace with palestine"):    
+#         if(string.count()):
+#             if("Or war is still going in gaza"):
+#                 print(item)
+
+
+
+
+# text="Kimano only Dressing Boys and Mans sporters"
+# message_text=text.replace('Ma','Mr').lower()
+# print(message_text)
+
+# text='Rooster is Singing'
+
+# number=25
+
+
+# result=''
+
+# for animal in text:
+#     result=text.replace('Roo','Raa').replace('Si','So')
+#     number*=2
+#     print(result,number)
+
+# import re
+
+# def titlecase(s):
+#     return re.sub(r"[A-Za-z]+('[A-Za-z]+)?",
+#     lambda mo:mo.group(0)[0].upper()+
+#     mo.group(0)[1:].lower(),
+#     s)
+
+# text="He's an enginner,isn,t he?"
+# print(titlecase(text))
+
+# number = "-290"
+# print(number.zfill(8))
+
+# number = "+290"
+# print(number.zfill(8))
+
+# text = "--random+text"
+# print(text.zfill(20))
+
+
+
