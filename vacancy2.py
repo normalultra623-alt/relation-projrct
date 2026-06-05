@@ -238,50 +238,95 @@
 # """)
 
 
+# import sqlite3
+
+# conn = sqlite3.connect("database.db")
+# cursor = conn.cursor()
+
+# cursor.execute(
+#     "SELECT * FROM Elanlar WHERE ad LIKE ?",
+#     ("%PHP%",)
+# )
+
+# netice = cursor.fetchall()
+
+# for elan in netice:
+#     print(elan)
+
+# conn.close()
+
+
+
+# elanlar = [
+#     "Python Developer",
+#     "PHP Backend Developer",
+#     "Java Developer",
+#     "Senior PHP Developer",
+#     "C# Programmer"
+# ]
+
+# for elan in elanlar:
+#     if "PHP" in elan:
+#         print(elan)
+
+
+
+# elanlar = [
+#     {"ad": "Python Developer"},
+#     {"ad": "PHP Backend Developer"},
+#     {"ad": "Java Developer"},
+#     {"ad": "Senior PHP Developer"}
+# ]
+
+# for elan in elanlar:
+#     if "PHP" in elan["ad"]:
+#         print(elan)
+
+
+# {'ad': 'PHP Backend Developer'}
+# {'ad': 'Senior PHP Developer'}
+
+
+
+# import sqlite3
+
+# conn=sqlite3.connect("database_db")
+# cursor=conn.cursor()
+
+
+# cursor.execute("""
+#                UPDATE elanlar
+#                SET maas=maas*1.15
+#                WHERE maas<2000
+#                  AND bitme_tarixi>='2022-07-10'
+#                """)
+
+# conn.commit()
+# conn.close()
+
+
+
+
 import sqlite3
 
 conn = sqlite3.connect("database.db")
 cursor = conn.cursor()
 
-cursor.execute(
-    "SELECT * FROM Elanlar WHERE ad LIKE ?",
-    ("%PHP%",)
-)
+query = """
+SELECT company_name,
+AVG(salary) AS average_salary
+FROM vacancies
+WHERE expire_date >= CURRENT_DATE
+GROUP BY company_name
+HAVING AVG(salary) > 2000;
+"""
 
-netice = cursor.fetchall()
+cursor.execute(query)
 
-for elan in netice:
-    print(elan)
+for row in cursor.fetchall():
+    print(f"Şirkət: {row[0]}, Orta maaş: {row[1]:.2f}")
 
 conn.close()
 
 
 
-elanlar = [
-    "Python Developer",
-    "PHP Backend Developer",
-    "Java Developer",
-    "Senior PHP Developer",
-    "C# Programmer"
-]
-
-for elan in elanlar:
-    if "PHP" in elan:
-        print(elan)
-
-
-
-elanlar = [
-    {"ad": "Python Developer"},
-    {"ad": "PHP Backend Developer"},
-    {"ad": "Java Developer"},
-    {"ad": "Senior PHP Developer"}
-]
-
-for elan in elanlar:
-    if "PHP" in elan["ad"]:
-        print(elan)
-
-
-{'ad': 'PHP Backend Developer'}
-{'ad': 'Senior PHP Developer'}
